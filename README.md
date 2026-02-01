@@ -1,8 +1,56 @@
-# React + Vite
+# 🍔 QuickBite – Online Food Delivery Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+QuickBite is a modern and user-friendly **food delivery web application** built using **React + Vite**.  
+It provides a smooth, fast, and responsive experience for browsing and ordering food online.
 
-Currently, two official plugins are available:
+🌐 **Live Demo:**  
+👉 https://quick-bite-bay-nu.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
+
+## 🚀 Features
+
+- 🍕 Browse food items easily
+- 🛒 Cart management with Redux Toolkit
+- 🔔 Notifications using React Toastify
+- ⚡ Fast performance with Vite
+- 🎨 Modern UI with Tailwind CSS
+- 📱 Fully responsive design
+- ♻️ Clean and reusable React components
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+- **React 18**
+- **Redux Toolkit**
+- **React Redux**
+- **React Icons**
+- **React Toastify**
+
+### Styling
+- **Tailwind CSS**
+- **PostCSS**
+- **Autoprefixer**
+
+### Tooling
+- **Vite**
+- **ESLint**
+
+### Deployment
+- **Vercel**
+
+---
+
+## 📦 NPM Packages Used
+
+```json
+react
+react-dom
+@reduxjs/toolkit
+react-redux
+react-icons
+react-toastify
+tailwindcss
+vite
